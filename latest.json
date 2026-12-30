@@ -1,8 +1,8 @@
 {
  "mod": {
-  "version": "0.4.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.4.0.jar",
-  "sha256": "038bf60f390671fc6a1689939f8dbb306b0fac13acd264c0bf911169b2cd64bd"
+  "version": "0.5.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.5.0.jar",
+  "sha256": "db18df9392f67fa770e9b408887931ea6fb4bae749e2539dafceac496036f5a0"
  },
  "launcher": {
   "version": "1.1.0",
@@ -18,10 +18,10 @@
  "fabric": "0.19.5",
  "server": "",
  "notes": [
-  "원귀 사건 마흔여덟과 마을 의뢰",
-  "진짜 이름 부르기",
-  "마을 재건: 대장간, 의원, 장터, 망루",
-  "고을 사람들",
-  "서버와 모두가 함께 0.4.0 이어야 접속돼요"
+  "고을마다 북문 밖 너른 들: 강, 호수, 숲, 가 볼 곳 열다섯",
+  "놀거리: 낚시, 활쏘기, 씨름, 말 경주, 연날리기, 보물찾기 외",
+  "내통자 추적과 어전 비무",
+  "말 타기 H, 책과 지도 N",
+  "서버와 모두가 함께 0.5.0 이어야 접속돼요"
  ]
 }

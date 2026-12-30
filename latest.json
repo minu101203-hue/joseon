@@ -1,8 +1,8 @@
 {
  "mod": {
-  "version": "0.3.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.3.0.jar",
-  "sha256": "95d8edbd90c1806118da3433a32013fa609cdf89471e94a879b22dcd9d9591e3"
+  "version": "0.4.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.4.0.jar",
+  "sha256": "038bf60f390671fc6a1689939f8dbb306b0fac13acd264c0bf911169b2cd64bd"
  },
  "launcher": {
   "version": "1.1.0",
@@ -18,10 +18,10 @@
  "fabric": "0.19.5",
  "server": "",
  "notes": [
-  "본편 추가: 대귀 여덟, 팔흉 여덟, 그리고 만흉",
-  "팔도와 한양, 역참으로 이동",
-  "검결 24종",
-  "각성 네 가지와 합검",
-  "서버와 모두가 함께 0.3.0 이어야 접속돼요"
+  "원귀 사건 마흔여덟과 마을 의뢰",
+  "진짜 이름 부르기",
+  "마을 재건: 대장간, 의원, 장터, 망루",
+  "고을 사람들",
+  "서버와 모두가 함께 0.4.0 이어야 접속돼요"
  ]
 }

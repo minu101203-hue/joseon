@@ -1,8 +1,8 @@
 {
  "mod": {
-  "version": "0.6.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.6.0.jar",
-  "sha256": "d1a65da2515a1615e5d75310209092a64fd85af1ee26a9e954dccb238aede69d"
+  "version": "0.6.1",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.6.1.jar",
+  "sha256": "f406697c4d61168ffedd8a253212840854c891ea4dd79c294d9cf015077b9914"
  },
  "launcher": {
   "version": "1.1.0",
@@ -23,6 +23,6 @@
   "귀신 누각과 칼 벼리기, 오늘의 지령",
   "검결마다 다른 칼질, 검결 아이콘",
   "화면 가운데를 비우고 다친 부위는 몸 그림으로",
-  "서버와 모두가 함께 0.6.0 이어야 접속돼요"
+  "서버와 모두가 함께 0.6 이어야 접속돼요"
  ]
 }

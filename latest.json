@@ -1,8 +1,8 @@
 {
  "mod": {
-  "version": "0.5.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.5.0.jar",
-  "sha256": "db18df9392f67fa770e9b408887931ea6fb4bae749e2539dafceac496036f5a0"
+  "version": "0.6.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.6.0.jar",
+  "sha256": "d1a65da2515a1615e5d75310209092a64fd85af1ee26a9e954dccb238aede69d"
  },
  "launcher": {
   "version": "1.1.0",
@@ -18,10 +18,11 @@
  "fabric": "0.19.5",
  "server": "",
  "notes": [
-  "고을마다 북문 밖 너른 들: 강, 호수, 숲, 가 볼 곳 열다섯",
-  "놀거리: 낚시, 활쏘기, 씨름, 말 경주, 연날리기, 보물찾기 외",
-  "내통자 추적과 어전 비무",
-  "말 타기 H, 책과 지도 N",
-  "서버와 모두가 함께 0.5.0 이어야 접속돼요"
+  "만흉각: 흩어진 채 싸우는 팔흉 셋과 악사 탄금",
+  "내통자의 진짜 얼굴",
+  "귀신 누각과 칼 벼리기, 오늘의 지령",
+  "검결마다 다른 칼질, 검결 아이콘",
+  "화면 가운데를 비우고 다친 부위는 몸 그림으로",
+  "서버와 모두가 함께 0.6.0 이어야 접속돼요"
  ]
 }

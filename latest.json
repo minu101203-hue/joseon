@@ -1,8 +1,8 @@
 {
  "mod": {
-  "version": "0.2.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.2.0.jar",
-  "sha256": "516ff8051fc36dd267cb2a8fa910595532be99819fd7c6917e64b048db268833"
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.3.0.jar",
+  "sha256": "95d8edbd90c1806118da3433a32013fa609cdf89471e94a879b22dcd9d9591e3"
  },
  "launcher": {
   "version": "1.1.0",
@@ -18,9 +18,10 @@
  "fabric": "0.19.5",
  "server": "",
  "notes": [
-  "검결마다 다섯 식과 오의 하나",
-  "첫 접속 때 옛이야기와 이름 정하기",
-  "기술 글씨를 작게 줄여 옆으로 옮김",
-  "맥 런처 추가"
+  "본편 추가: 대귀 여덟, 팔흉 여덟, 그리고 만흉",
+  "팔도와 한양, 역참으로 이동",
+  "검결 24종",
+  "각성 네 가지와 합검",
+  "서버와 모두가 함께 0.3.0 이어야 접속돼요"
  ]
 }

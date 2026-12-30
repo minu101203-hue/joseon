@@ -1,0 +1,26 @@
+{
+ "mod": {
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.2.0.jar",
+  "sha256": "516ff8051fc36dd267cb2a8fa910595532be99819fd7c6917e64b048db268833"
+ },
+ "launcher": {
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-launcher-1.1.0.exe",
+  "sha256": "88a95f84da19f302afccf2b98779fc4ae2d0643bb6d1b4f0f0a7a99ad694684d"
+ },
+ "launcher_mac": {
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-launcher-mac-1.1.0.zip",
+  "sha256": "8ea9770bfaa87756f274a6b1866a4135892c6f0673d2d9b988a186094e2efd8f"
+ },
+ "minecraft": "26.1.2",
+ "fabric": "0.19.5",
+ "server": "",
+ "notes": [
+  "검결마다 다섯 식과 오의 하나",
+  "첫 접속 때 옛이야기와 이름 정하기",
+  "기술 글씨를 작게 줄여 옆으로 옮김",
+  "맥 런처 추가"
+ ]
+}

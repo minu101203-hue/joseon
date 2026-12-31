@@ -5,14 +5,14 @@
   "sha256": "a2cf0c2df8bcbe0c52c2b8b727c96ca645e7a2ae992e9bc126788f286d7a00fb"
  },
  "launcher": {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-launcher-1.1.0.exe",
-  "sha256": "88a95f84da19f302afccf2b98779fc4ae2d0643bb6d1b4f0f0a7a99ad694684d"
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-launcher-1.2.0.exe",
+  "sha256": "2b1006450ce07d872a63d521c77ee886b247e2e45e7f96a755cfb3ad526f1a89"
  },
  "launcher_mac": {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-launcher-mac-1.1.0.zip",
-  "sha256": "8ea9770bfaa87756f274a6b1866a4135892c6f0673d2d9b988a186094e2efd8f"
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-launcher-mac-1.2.0.zip",
+  "sha256": "c5f4853d8b3662ee1f368832c63dcb2a9f9ddeaee06ef1907c5a81fcfd870cbd"
  },
  "minecraft": "26.1.2",
  "fabric": "0.19.5",

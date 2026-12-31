@@ -1,8 +1,8 @@
 {
  "mod": {
-  "version": "0.12.1",
-  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.12.1.jar",
-  "sha256": "c88ab8931d9aaff9cc059be63fe8c109ad8de9d31fde1a3b4627877bd2c5649b"
+  "version": "0.12.2",
+  "url": "https://raw.githubusercontent.com/minu101203-hue/joseon/main/joseon-0.12.2.jar",
+  "sha256": "22436c66fc571238ceec63f9587db7a6abc76312326eab745940299b2d522855"
  },
  "launcher": {
   "version": "1.2.0",
@@ -18,9 +18,7 @@
  "fabric": "0.19.5",
  "server": "",
  "notes": [
-  "귀신 등급: 잡귀, 원귀, 악귀, 흉악귀, 만월. 보스는 악귀 8에서 1, 흉악귀 8에서 1로 부른다",
-  "원귀 48마리의 과거 회상 컷신이 생겼다. 처음 벨 때 나온다",
-  "F 로 하는 일마다 다른 동작과 손에 쥐는 물건이 생겼고, 그동안 화면이 옆으로 돌아 손이 보인다",
-  "대장간에서 칼을 벼리면 직접 망치질을 한다"
+  "첫 컷신: 인물이 상대와 가는 길을 제대로 바라본다. 검결 장면은 앞모습이 보이고, 마지막에 내 캐릭터가 돌아본다",
+  "칼소리: 뽑기, 넣기, 튕겨내기, 막기, 베기를 실제 쇳소리 녹음으로 바꿨다. 같은 소리도 조금씩 다르게 난다"
  ]
 }
